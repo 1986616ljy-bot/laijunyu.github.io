@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赖俊宇 Junyu Lai — 软件工程在读 &amp; 开发者</title>
+  <meta name="description" content="赖俊宇的个人作品集与简历，南昌理工学院软件工程大二学生，专注 Web 开发与产品实践。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="返回顶部">
+        <span class="brand-mark">L.</span>
+        <span class="brand-name">赖俊宇</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#highlights">荣誉与成长</a>
+        <a href="#experience">教育与经历</a>
+        <a href="#skills">学习方向</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-icon" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button class="btn btn-outline btn-sm print-btn" id="printBtn" type="button">
+          导出简历
+        </button>
+        <button class="btn-icon mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="打开菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端折叠菜单 -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#highlights">荣誉与成长</a>
+      <a href="#experience">教育与经历</a>
+      <a href="#skills">学习方向</a>
+      <a href="#contact">联系</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Bento Grid -->
+    <section class="section hero-section">
+      <div class="container">
+        <div class="bento-hero">
+          <!-- 主介绍卡片 -->
+          <article class="bento-card hero-intro reveal">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to internships &amp; collaborations · 欢迎交流与实习机会</span>
+            </div>
+            <h1 class="hero-title">
+              在代码与设计之间，<br />
+              构建<em>克制而有温度</em>的数字产品。
+            </h1>
+            <p class="hero-desc">
+              你好，我是 <strong>赖俊宇 (Junyu Lai)</strong>，来自江西赣州，现为南昌理工学院计算机信息工程学院 25 级软件工程一班学生及班级学生干部。在专注专业课学习与 Web 开发实践的同时，也积极参与英语学科竞赛与班级事务管理。
+            </p>
+            <div class="hero-cta">
+              <a href="#highlights" class="btn btn-primary">了解我的成长</a>
+              <button class="btn btn-secondary" id="heroCopyEmail" type="button" data-email="1986616ljy@gmail.com">
+                复制联系邮箱
+              </button>
+            </div>
+          </article>
+
+          <!-- 个人视觉名片卡片 -->
+          <aside class="bento-card hero-profile reveal">
+            <div class="profile-avatar" aria-hidden="true">
+              <span>JL</span>
+            </div>
+            <div class="profile-meta">
+              <p class="meta-label">HOMETOWN &amp; BASE</p>
+              <p class="meta-value">江西赣州 · 现居南昌</p>
+              <p class="meta-sub" id="localClock">--:--:-- CST</p>
+            </div>
+            <div class="profile-divider"></div>
+            <div class="profile-meta">
+              <p class="meta-label">COLLEGE &amp; CLASS</p>
+              <p class="meta-value">计算机信息工程学院 · 25级软件工程一班</p>
+            </div>
+          </aside>
+
+          <!-- 数据亮点卡片 1 -->
+          <div class="bento-card hero-stat reveal">
+            <span class="stat-index">01</span>
+            <p class="stat-number">81.7<span class="stat-unit">分</span></p>
+            <p class="stat-label">加权平均成绩 · 综测班级 13/62</p>
+          </div>
+
+          <!-- 数据亮点卡片 2 -->
+          <div class="bento-card hero-stat reveal">
+            <span class="stat-index">02</span>
+            <p class="stat-number">2<span class="stat-unit">项省级</span></p>
+            <p class="stat-label">全国大学生翻译/作文大赛获奖 · CET-4</p>
+          </div>
+
+          <!-- 近期动态卡片 -->
+          <div class="bento-card hero-now reveal">
+            <span class="stat-index">NOW</span>
+            <p class="now-title">兼顾软件工程专业学习、Web 项目开发与班级学生工作</p>
+            <p class="now-sub">政治面貌：共青团员 · 获院系推荐参评「优秀学生干部」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 荣誉与成长方向 -->
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">HONORS &amp; MILESTONES · 01</p>
+            <h2 class="section-title">荣誉与成长</h2>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <article class="bento-card work-card reveal">
+            <div class="work-cover work-cover--warm">
+              <div class="editorial-specimen">CET-4</div>
+            </div>
+            <div class="work-content">
+              <div class="work-meta">
+                <span class="tag">学科竞赛</span>
+                <span class="tag">省级奖项</span>
+                <span class="work-year">2025 — 2026</span>
+              </div>
+              <h3 class="work-title">英语能力与省级竞赛获奖</h3>
+              <p class="work-summary">
+                通过全国大学生英语四级考试（CET-4），并获得全国大学生翻译大赛省级二等奖、全国大学生英语作文大赛省级三等奖。
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card work-card reveal">
+            <div class="work-cover work-cover--sage">
+              <div class="chart-bars" aria-hidden="true">
+                <span style="height:45%"></span>
+                <span style="height:60%"></span>
+                <span style="height:75%"></span>
+                <span style="height:82%"></span>
+                <span style="height:90%"></span>
+              </div>
+            </div>
+            <div class="work-content">
+              <div class="work-meta">
+                <span class="tag">学业与学生工作</span>
+                <span class="work-year">大二在读</span>
+              </div>
+              <h3 class="work-title">优秀学生干部推荐 &amp; 学业成绩</h3>
+              <p class="work-summary">
+                加权平均成绩 81.7 分，综测班级排名 13/62；担任 25 级软件工程一班学生干部，获学院推荐参评「优秀学生干部」。
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card work-card work-card--wide reveal">
+            <div class="work-cover work-cover--slate">
+              <div class="work-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-line w-40"></div>
+                  <div class="mockup-line w-80 tall"></div>
+                  <div class="mockup-grid">
+                    <div></div><div></div><div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-content">
+              <div class="work-meta">
+                <span class="tag">个人主页</span>
+                <span class="tag">成长记录</span>
+                <span class="work-year">2026 · 起点</span>
+              </div>
+              <h3 class="work-title">从零开始的个人主页与实践计划</h3>
+              <p class="work-summary">
+                目前我还在软件工程专业打基础阶段，还没有正式上线的商业或开源项目。这个个人网站是我记录大学成长、整理学习笔记与迎接未来第一个完整实战项目的起点。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 经历与教育 -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">EXPERIENCE &amp; EDUCATION · 02</p>
+            <h2 class="section-title">工作与教育经历</h2>
+          </div>
+        </div>
+
+        <div class="exp-layout">
+          <div class="exp-list">
+            <article class="bento-card exp-item reveal">
+              <div class="exp-period">2025 — 至今</div>
+              <div class="exp-body">
+                <h3>25级软件工程一班 · 本科在读 &amp; 班级学生干部</h3>
+                <p class="exp-place">南昌理工学院 · 计算机信息工程学院</p>
+                <p class="exp-desc">
+                  加权平均成绩 81.7 分，综合测评班级排名 13/62。作为班级学生干部，协助辅导员和班主任开展日常管理、班会组织、学风建设与信息传达，主动帮助同学解决学习生活中的困难，获学院推荐参评「优秀学生干部」。
+                </p>
+              </div>
+            </article>
+
+            <article class="bento-card exp-item reveal">
+              <div class="exp-period">学科竞赛 &amp; 证书</div>
+              <div class="exp-body">
+                <h3>英语能力与省级学科竞赛获奖</h3>
+                <p class="exp-place">校级及以上重要奖项</p>
+                <p class="exp-desc">
+                  已通过全国大学生英语四级考试（CET-4），并荣获全国大学生翻译大赛省级二等奖、全国大学生英语作文大赛省级三等奖，具备扎实的中英文读写与文档查阅能力。
+                </p>
+              </div>
+            </article>
+
+            <article class="bento-card exp-item reveal">
+              <div class="exp-period">2025 — 至今</div>
+              <div class="exp-body">
+                <h3>独立 Web 开发与校园实践</h3>
+                <p class="exp-place">个人项目 · 志愿服务与文体活动</p>
+                <p class="exp-desc">
+                  持续进行前端与全栈技术实践，注重代码规范与界面体验；同时积极参加主题教育活动、志愿服务与校园文体活动。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 课程与学习方向 -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">LEARNING &amp; FOUNDATION · 03</p>
+            <h2 class="section-title">课程与学习方向</h2>
+          </div>
+        </div>
+
+        <div class="skills-bento">
+          <article class="bento-card skill-card reveal">
+            <span class="stat-index">01 / CS CORE</span>
+            <h3>软件工程专业基础</h3>
+            <p>系统学习计算机核心课程，注重扎实的编码规范与逻辑思维训练。</p>
+            <div class="skill-tags">
+              <span>数据结构与算法</span>
+              <span>面向对象编程</span>
+              <span>数据库原理</span>
+              <span>计算机网络</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card reveal">
+            <span class="stat-index">02 / WEB DEV</span>
+            <h3>Web 开发技术栈</h3>
+            <p>持续学习现代前端与基础后端技术，准备将所学应用到实际项目中。</p>
+            <div class="skill-tags">
+              <span>HTML5 / CSS3</span>
+              <span>JavaScript</span>
+              <span>Git / GitHub</span>
+              <span>Linux 基础</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card reveal">
+            <span class="stat-index">03 / SOFT SKILLS</span>
+            <h3>英语能力与团队协作</h3>
+            <p>兼具英语读写翻译基础与班级组织协调经验，善于沟通与推进事务落地。</p>
+            <div class="skill-tags">
+              <span>CET-4</span>
+              <span>英文技术文档阅读</span>
+              <span>班级事务组织</span>
+              <span>团队协作</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="bento-card contact-card reveal">
+          <div class="contact-main">
+            <p class="section-kicker">GET IN TOUCH · 04</p>
+            <h2 class="contact-title">有想法、项目合作或只是想打个招呼？</h2>
+            <p class="contact-desc">
+              我通常会在 24 小时内回复邮件。无论是全职机会、独立产品顾问，还是探讨排版与技术，都欢迎联系。
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:1986616ljy@gmail.com" class="btn btn-primary">发送邮件</a>
+              <button class="btn btn-secondary" id="footerCopyEmail" type="button" data-email="1986616ljy@gmail.com">
+                1986616ljy@gmail.com · 点击复制
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <p class="meta-label">ELSEWHERE</p>
+            <a href="https://github.com" target="_blank" rel="noreferrer" class="social-row">
+              <span>GitHub</span>
+              <span>↗</span>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noreferrer" class="social-row">
+              <span>X (Twitter)</span>
+              <span>↗</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="social-row">
+              <span>LinkedIn</span>
+              <span>↗</span>
+            </a>
+            <a href="https://read.cv" target="_blank" rel="noreferrer" class="social-row">
+              <span>Read.cv</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 赖俊宇 Junyu Lai. Crafted with HTML, CSS &amp; Vanilla JS.</p>
+      <a href="#top" class="back-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- 作品详情弹窗 -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+      <div class="modal-meta" id="modalMeta"></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-section">
+        <h4>核心亮点</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>技术栈</h4>
+        <div class="skill-tags" id="modalStack"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
